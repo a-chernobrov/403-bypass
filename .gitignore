@@ -1,0 +1,22 @@
+# Results
+results.json
+results.txt
+*.json
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+
+# Test files
+test_urls.txt
+
+# IDE
+.vscode/
+.idea/
+.
